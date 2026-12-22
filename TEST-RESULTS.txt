@@ -1,0 +1,20 @@
+test_backup_collision (test_vault.VaultCliTests.test_backup_collision) ... ok
+test_corruption_even_with_rehashed_manifest (test_vault.VaultCliTests.test_corruption_even_with_rehashed_manifest) ... ok
+test_existing_sidecar_refused (test_vault.VaultCliTests.test_existing_sidecar_refused) ... ok
+test_invalid_source_cleanup (test_vault.VaultCliTests.test_invalid_source_cleanup) ... ok
+test_live_wal_backup (test_vault.VaultCliTests.test_live_wal_backup) ... ok
+test_manifest_path_injection (test_vault.VaultCliTests.test_manifest_path_injection) ... ok
+test_partial_backup_listed_but_never_restored (test_vault.VaultCliTests.test_partial_backup_listed_but_never_restored) ... ok
+test_path_traversal_name (test_vault.VaultCliTests.test_path_traversal_name) ... ok
+test_restore_collision (test_vault.VaultCliTests.test_restore_collision) ... ok
+test_roundtrip_and_listing (test_vault.VaultCliTests.test_roundtrip_and_listing) ... ok
+test_snapshot_is_point_in_time (test_vault.VaultCliTests.test_snapshot_is_point_in_time) ... ok
+test_symlink_restore_refused (test_vault.VaultCliTests.test_symlink_restore_refused) ... ok
+test_tampered_snapshot (test_vault.VaultCliTests.test_tampered_snapshot) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 3.105s
+
+OK
+
+Interpreter: Python 3.12.16
